@@ -1,15 +1,15 @@
 {
   "libs": [
     {
-      "name": "libLiteG.so",
-      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libLiteG.so"
+      "name": "libLiteGv2.so",
+      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libLiteGv2.so"
     }
   ],
   "expiry_date": "2026-12-20",
   "title": "Application Expired",
   "message": "Application has been Expired, Please Wait And join our Telegram channel for the latest update.",
   "telegram": "https://t.me/yourChannel",
-"floating_text": "🔥TeleGram>@GX_KINGXX WH Mod 64BIT💗",
+"floating_text": "🔥TeleGram>@GX_KINGXX Mod 64BIT V2💗",
   "wh_enabled": true,
   "wh_expiry": "20261220"
 }
