@@ -1,8 +1,8 @@
 {
   "libs": [
     {
-      "name": "libLiteG.so",
-      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libLiteG.so"
+      "name": "libLiteGv2.so",
+      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libLiteGv2.so"
     }
   ],
   "expiry_date": "2026-12-20",
