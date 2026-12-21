@@ -1,15 +1,15 @@
 {
   "libs": [
     {
-      "name": "libhelp.so",
-      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libhelp.so"
+      "name": "libitsayu.so",
+      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libitsayu.so"
     }
   ],
   "expiry_date": "2027-01-20",
   "title": "Application Expired",
   "message": "Application has been Expired, Please Wait And join our Telegram channel for the latest update.",
   "telegram": "https://t.me/yourChannel",
-"floating_text": "TeleGram>@GX_KINGXX Mod 64BIT Fixed",
+"floating_text": "TeleGram>@GX_KINGXX Mod 64BIT Fixed ✅",
   "wh_enabled": true,
   "wh_expiry": "20270120"
 }
