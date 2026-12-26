@@ -1,8 +1,8 @@
 {
   "libs": [
     {
-      "name": "libandroid_v.so",
-      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libandroid_v.so"
+      "name": "libitsayushWh.so",
+      "url": "https://raw.githubusercontent.com/ayush202003/AyuSh-WH-4.7/refs/heads/main/libitsayushWh.so"
     }
   ],
   "expiry_date": "2027-01-20",
